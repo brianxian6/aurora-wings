@@ -1,5 +1,11 @@
 # Aurora Wings — Ring Run over the Valley
 
+![make.fun bounty](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/brianxian6/aurora-wings/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/brianxian6/aurora-wings/reward.svg)
+
+Entry for the make.fun bounty [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200).
+
 A complete, original, offline flight game for a desktop browser. Chase view over a
 river valley at dawn: thread the golden rings, dodge hot-air balloons and birds,
 ride out crosswind gusts, and watch your altitude, airspeed and heading on the
